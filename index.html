@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carpintería Artesanal | Muebles y Trabajos en Madera a Medida</title>
+    <meta name="description" content="Carpintería artesanal especializada en muebles a medida, puertas, ventanas, cocinas y todo tipo de trabajos en madera. Calidad y tradición.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="#inicio" class="logo">
+                <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="4" y="18" width="32" height="4" rx="1" fill="currentColor"/>
+                    <rect x="8" y="8" width="4" height="24" rx="1" fill="currentColor" transform="rotate(-15 10 20)"/>
+                    <rect x="26" y="8" width="4" height="24" rx="1" fill="currentColor" transform="rotate(15 28 20)"/>
+                    <circle cx="20" cy="20" r="3" fill="currentColor"/>
+                </svg>
+                <span>Carpintería <strong>Artesanal</strong></span>
+            </a>
+            <nav class="nav" id="nav">
+                <a href="#inicio" class="nav-link">Inicio</a>
+                <a href="#servicios" class="nav-link">Servicios</a>
+                <a href="#proyectos" class="nav-link">Proyectos</a>
+                <a href="#nosotros" class="nav-link">Nosotros</a>
+                <a href="#testimonios" class="nav-link">Testimonios</a>
+                <a href="#contacto" class="nav-link btn-nav">Contacto</a>
+            </nav>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Creamos muebles que <br><span class="highlight">cuentan historias</span></h1>
+            <p class="hero-text">Más de 20 años transformando madera en piezas únicas. Diseño personalizado, artesanía de calidad y acabados excepcionales.</p>
+            <div class="hero-buttons">
+                <a href="#proyectos" class="btn btn-primary">Ver Proyectos</a>
+                <a href="#contacto" class="btn btn-secondary">Pedir Presupuesto</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">20+</span>
+                    <span class="stat-label">Años de experiencia</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Proyectos realizados</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Madera natural</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="servicios">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Nuestros Servicios</span>
+                <h2>Soluciones en madera <br>para cada necesidad</h2>
+                <p>Ofrecemos una amplia gama de servicios de carpintería, desde muebles a medida hasta reformas integrales.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><rect x="8" y="12" width="32" height="24" rx="2" stroke="currentColor" stroke-width="2"/><line x1="8" y1="20" x2="40" y2="20" stroke="currentColor" stroke-width="2"/><rect x="14" y="24" width="8" height="8" rx="1" stroke="currentColor" stroke-width="2"/><line x1="28" y1="26" x2="34" y2="26" stroke="currentColor" stroke-width="2"/><line x1="28" y1="30" x2="34" y2="30" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3>Muebles a Medida</h3>
+                    <p>Diseñamos y fabricamos muebles únicos adaptados a tu espacio y estilo. Armarios, estanterías, cómodas y más.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><rect x="10" y="6" width="28" height="36" rx="2" stroke="currentColor" stroke-width="2"/><rect x="14" y="10" width="8" height="12" rx="1" stroke="currentColor" stroke-width="2"/><rect x="26" y="10" width="8" height="12" rx="1" stroke="currentColor" stroke-width="2"/><line x1="10" y1="26" x2="38" y2="26" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="32" r="2" fill="currentColor"/><circle cx="28" cy="32" r="2" fill="currentColor"/></svg>
+                    </div>
+                    <h3>Puertas y Ventanas</h3>
+                    <p>Fabricación e instalación de puertas y ventanas de madera maciza con acabados de primera calidad.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="14" width="36" height="22" rx="2" stroke="currentColor" stroke-width="2"/><line x1="6" y1="22" x2="42" y2="22" stroke="currentColor" stroke-width="2"/><rect x="10" y="26" width="10" height="6" rx="1" stroke="currentColor" stroke-width="2"/><circle cx="36" cy="18" r="2" fill="currentColor"/><line x1="14" y1="14" x2="14" y2="10" stroke="currentColor" stroke-width="2"/><line x1="34" y1="14" x2="34" y2="10" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3>Cocinas Integrales</h3>
+                    <p>Cocinas completas diseñadas para maximizar el espacio y la funcionalidad con materiales de la más alta calidad.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><path d="M24 6L6 18V42H18V30H30V42H42V18L24 6Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><rect x="18" y="30" width="12" height="12" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3>Suelos y Tarimas</h3>
+                    <p>Instalación de suelos de madera, tarimas y parquet con los mejores acabados y garantía de durabilidad.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><path d="M8 36L14 12H34L40 36" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><line x1="6" y1="36" x2="42" y2="36" stroke="currentColor" stroke-width="2"/><line x1="24" y1="12" x2="24" y2="36" stroke="currentColor" stroke-width="2"/><ellipse cx="24" cy="10" rx="6" ry="4" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3>Pérgolas y Exteriores</h3>
+                    <p>Estructuras de madera para exteriores: pérgolas, cenadores, vallas y mobiliario de jardín resistente.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><path d="M12 38V20L24 10L36 20V38" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><line x1="8" y1="38" x2="40" y2="38" stroke="currentColor" stroke-width="2"/><rect x="20" y="26" width="8" height="12" rx="1" stroke="currentColor" stroke-width="2"/><rect x="16" y="22" width="6" height="4" rx="1" stroke="currentColor" stroke-width="1.5"/></svg>
+                    </div>
+                    <h3>Restauración</h3>
+                    <p>Restauramos y damos nueva vida a muebles antiguos, respetando su esencia y mejorando su funcionalidad.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects / Portfolio -->
+    <section class="projects" id="proyectos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Nuestro Trabajo</span>
+                <h2>Proyectos que <br>hablan por nosotros</h2>
+                <p>Cada proyecto es una pieza única creada con pasión, dedicación y los mejores materiales.</p>
+            </div>
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="muebles">Muebles</button>
+                <button class="filter-btn" data-filter="cocinas">Cocinas</button>
+                <button class="filter-btn" data-filter="puertas">Puertas</button>
+                <button class="filter-btn" data-filter="exteriores">Exteriores</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-category="muebles">
+                    <div class="project-image" style="background-color: #8B7355;">
+                        <div class="project-placeholder">
+                            <svg viewBox="0 0 80 60" fill="none"><rect x="15" y="15" width="50" height="30" rx="3" stroke="white" stroke-width="2"/><line x1="15" y1="25" x2="65" y2="25" stroke="white" stroke-width="2"/><rect x="20" y="30" width="15" height="10" rx="1" stroke="white" stroke-width="1.5"/></svg>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Estantería de Roble</h3>
+                        <p>Mueble a medida con acabado natural</p>
+                    </div>
+                </div>
+                <div class="project-card" data-category="cocinas">
+                    <div class="project-image" style="background-color: #A0855B;">
+                        <div class="project-placeholder">
+                            <svg viewBox="0 0 80 60" fill="none"><rect x="10" y="10" width="60" height="35" rx="3" stroke="white" stroke-width="2"/><line x1="10" y1="22" x2="70" y2="22" stroke="white" stroke-width="2"/><rect x="15" y="26" width="18" height="14" rx="1" stroke="white" stroke-width="1.5"/><circle cx="55" cy="16" r="3" fill="white" opacity="0.7"/></svg>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Cocina Integral Nogal</h3>
+                        <p>Diseño moderno con isla central</p>
+                    </div>
+                </div>
+                <div class="project-card" data-category="puertas">
+                    <div class="project-image" style="background-color: #6B5B45;">
+                        <div class="project-placeholder">
+                            <svg viewBox="0 0 80 60" fill="none"><rect x="25" y="5" width="30" height="50" rx="2" stroke="white" stroke-width="2"/><circle cx="48" cy="32" r="2.5" fill="white" opacity="0.7"/><rect x="30" y="10" width="20" height="15" rx="1" stroke="white" stroke-width="1.5"/></svg>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Puerta Principal Tallada</h3>
+                        <p>Madera maciza con diseño clásico</p>
+                    </div>
+                </div>
+                <div class="project-card" data-category="muebles">
+                    <div class="project-image" style="background-color: #9B8B6E;">
+                        <div class="project-placeholder">
+                            <svg viewBox="0 0 80 60" fill="none"><rect x="20" y="20" width="40" height="25" rx="2" stroke="white" stroke-width="2"/><line x1="40" y1="20" x2="40" y2="45" stroke="white" stroke-width="1.5"/><rect x="15" y="45" width="4" height="8" rx="1" fill="white" opacity="0.7"/><rect x="61" y="45" width="4" height="8" rx="1" fill="white" opacity="0.7"/></svg>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Mesa de Comedor</h3>
+                        <p>Pino tratado con capacidad para 8</p>
+                    </div>
+                </div>
+                <div class="project-card" data-category="exteriores">
+                    <div class="project-image" style="background-color: #7A6B52;">
+                        <div class="project-placeholder">
+                            <svg viewBox="0 0 80 60" fill="none"><line x1="10" y1="20" x2="70" y2="20" stroke="white" stroke-width="2"/><line x1="15" y1="20" x2="15" y2="50" stroke="white" stroke-width="2"/><line x1="65" y1="20" x2="65" y2="50" stroke="white" stroke-width="2"/><line x1="10" y1="15" x2="70" y2="15" stroke="white" stroke-width="1.5"/><line x1="40" y1="20" x2="40" y2="50" stroke="white" stroke-width="1.5" stroke-dasharray="3 3"/></svg>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Pérgola de Jardín</h3>
+                        <p>Estructura robusta con techo retráctil</p>
+                    </div>
+                </div>
+                <div class="project-card" data-category="cocinas">
+                    <div class="project-image" style="background-color: #B8976A;">
+                        <div class="project-placeholder">
+                            <svg viewBox="0 0 80 60" fill="none"><rect x="10" y="15" width="60" height="30" rx="2" stroke="white" stroke-width="2"/><line x1="35" y1="15" x2="35" y2="45" stroke="white" stroke-width="1.5"/><rect x="15" y="20" width="15" height="10" rx="1" stroke="white" stroke-width="1.5"/><circle cx="55" cy="25" r="4" stroke="white" stroke-width="1.5"/></svg>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Cocina Rústica</h3>
+                        <p>Estilo campestre con madera reciclada</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="nosotros">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="about-image-placeholder">
+                        <svg viewBox="0 0 300 400" fill="none">
+                            <rect width="300" height="400" rx="12" fill="#8B7355"/>
+                            <circle cx="150" cy="140" r="50" stroke="white" stroke-width="3" opacity="0.6"/>
+                            <path d="M100 220 Q150 200 200 220 L200 320 Q150 340 100 320 Z" stroke="white" stroke-width="3" fill="none" opacity="0.6"/>
+                            <rect x="80" y="350" width="140" height="2" fill="white" opacity="0.4"/>
+                            <rect x="100" y="360" width="100" height="2" fill="white" opacity="0.3"/>
+                        </svg>
+                        <span>Maestro Carpintero</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-tag">Sobre Nosotros</span>
+                    <h2>Tradición y artesanía <br>en cada pieza</h2>
+                    <p>Somos un taller de carpintería familiar con más de 20 años de experiencia. Nuestro compromiso con la calidad y la atención al detalle nos ha convertido en referentes de la carpintería artesanal.</p>
+                    <p>Trabajamos con las mejores maderas nacionales e importadas, seleccionadas cuidadosamente para garantizar durabilidad y belleza en cada proyecto.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            <span>Materiales de primera calidad</span>
+                        </div>
+                        <div class="feature">
+                            <svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            <span>Diseños personalizados</span>
+                        </div>
+                        <div class="feature">
+                            <svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            <span>Garantía de satisfacción</span>
+                        </div>
+                        <div class="feature">
+                            <svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            <span>Presupuestos sin compromiso</span>
+                        </div>
+                    </div>
+                    <a href="#contacto" class="btn btn-primary">Conócenos</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section class="process">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Cómo Trabajamos</span>
+                <h2>Un proceso sencillo <br>para resultados excepcionales</h2>
+            </div>
+            <div class="process-grid">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <h3>Consulta</h3>
+                    <p>Nos reunimos contigo para entender tus necesidades, medir el espacio y discutir ideas de diseño.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <h3>Diseño</h3>
+                    <p>Creamos un diseño personalizado con planos detallados y selección de materiales para tu aprobación.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <h3>Fabricación</h3>
+                    <p>Nuestros artesanos dan vida a tu proyecto en nuestro taller, cuidando cada detalle del proceso.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">04</div>
+                    <h3>Entrega</h3>
+                    <p>Instalamos y entregamos tu proyecto terminado, asegurándonos de que supere tus expectativas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonios">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Testimonios</span>
+                <h2>Lo que dicen <br>nuestros clientes</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.28l-4.77 2.51.91-5.32L2.27 6.7l5.34-.78L10 1z"/></svg>
+                        <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.28l-4.77 2.51.91-5.32L2.27 6.7l5.34-.78L10 1z"/></svg>
+                        <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.28l-4.77 2.51.91-5.32L2.27 6.7l5.34-.78L10 1z"/></svg>
+                        <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.28l-4.77 2.51.91-5.32L2.27 6.7l5.34-.78L10 1z"/></svg>
+                        <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.28l-4.77 2.51.91-5.32L2.27 6.7l5.34-.78L10 1z"/></svg>
+                    </div>
+                    <p class="testimonial-text">"Nos hicieron una cocina integral preciosa. El diseño, los materiales y el acabado son impecables. Superaron todas nuestras expectativas."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MG</div>
+                        <div>
+                            <strong>María García</strong>
+                            <span>Cocina integral</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.28l-4.77 2.51.91-5.32L2.27 6.7l5.34-.78L10 1z"/></svg>
+                        <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.28l-4.77 2.51.91-5.32L2.27 6.7l5.34-.78L10 1z"/></svg>
+                        <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.28l-4.77 2.51.91-5.32L2.27 6.7l5.34-.78L10 1z"/></svg>
+                        <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.28l-4.77 2.51.91-5.32L2.27 6.7l5.34-.78L10 1z"/></svg>
+                        <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.28l-4.77 2.51.91-5.32L2.27 6.7l5.34-.78L10 1z"/></svg>
+                    </div>
+                    <p class="testimonial-text">"Restauraron un armario antiguo de mi abuela y quedó como nuevo. Respetaron el estilo original y le dieron una segunda vida. Muy profesionales."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">CR</div>
+                        <div>
+                            <strong>Carlos Rodríguez</strong>
+                            <span>Restauración de muebles</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.28l-4.77 2.51.91-5.32L2.27 6.7l5.34-.78L10 1z"/></svg>
+                        <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.28l-4.77 2.51.91-5.32L2.27 6.7l5.34-.78L10 1z"/></svg>
+                        <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.28l-4.77 2.51.91-5.32L2.27 6.7l5.34-.78L10 1z"/></svg>
+                        <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.28l-4.77 2.51.91-5.32L2.27 6.7l5.34-.78L10 1z"/></svg>
+                        <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.28l-4.77 2.51.91-5.32L2.27 6.7l5.34-.78L10 1z"/></svg>
+                    </div>
+                    <p class="testimonial-text">"La pérgola que nos instalaron en el jardín es espectacular. Resistente, bonita y funcional. El equipo fue muy amable y puntual en todo momento."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AL</div>
+                        <div>
+                            <strong>Ana López</strong>
+                            <span>Pérgola exterior</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-tag">Contacto</span>
+                    <h2>Hablemos de <br>tu proyecto</h2>
+                    <p>¿Tienes una idea en mente? Cuéntanos qué necesitas y te ofreceremos un presupuesto personalizado sin compromiso.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            <div>
+                                <strong>Teléfono</strong>
+                                <span>+34 912 345 678</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <svg viewBox="0 0 24 24" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            <div>
+                                <strong>Email</strong>
+                                <span>info@carpinteria-artesanal.es</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <svg viewBox="0 0 24 24" fill="none"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2"/></svg>
+                            <div>
+                                <strong>Dirección</strong>
+                                <span>C/ de la Madera, 42<br>28001 Madrid, España</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/><polyline points="12,6 12,12 16,14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            <div>
+                                <strong>Horario</strong>
+                                <span>Lun - Vie: 8:00 - 18:00<br>Sáb: 9:00 - 14:00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nombre completo</label>
+                        <input type="text" id="name" name="name" required placeholder="Tu nombre">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Teléfono</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+34 600 000 000">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Servicio de interés</label>
+                        <select id="service" name="service">
+                            <option value="">Selecciona un servicio</option>
+                            <option value="muebles">Muebles a medida</option>
+                            <option value="puertas">Puertas y ventanas</option>
+                            <option value="cocinas">Cocinas integrales</option>
+                            <option value="suelos">Suelos y tarimas</option>
+                            <option value="exteriores">Pérgolas y exteriores</option>
+                            <option value="restauracion">Restauración</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Cuéntanos tu proyecto</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Describe lo que necesitas..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#inicio" class="logo">
+                        <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="18" width="32" height="4" rx="1" fill="currentColor"/>
+                            <rect x="8" y="8" width="4" height="24" rx="1" fill="currentColor" transform="rotate(-15 10 20)"/>
+                            <rect x="26" y="8" width="4" height="24" rx="1" fill="currentColor" transform="rotate(15 28 20)"/>
+                            <circle cx="20" cy="20" r="3" fill="currentColor"/>
+                        </svg>
+                        <span>Carpintería <strong>Artesanal</strong></span>
+                    </a>
+                    <p>Más de 20 años creando muebles y espacios únicos con la mejor madera y artesanía tradicional.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Servicios</h4>
+                    <a href="#servicios">Muebles a medida</a>
+                    <a href="#servicios">Puertas y ventanas</a>
+                    <a href="#servicios">Cocinas integrales</a>
+                    <a href="#servicios">Suelos y tarimas</a>
+                    <a href="#servicios">Pérgolas y exteriores</a>
+                    <a href="#servicios">Restauración</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Empresa</h4>
+                    <a href="#nosotros">Sobre nosotros</a>
+                    <a href="#proyectos">Proyectos</a>
+                    <a href="#testimonios">Testimonios</a>
+                    <a href="#contacto">Contacto</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Contacto</h4>
+                    <span>+34 912 345 678</span>
+                    <span>info@carpinteria-artesanal.es</span>
+                    <span>C/ de la Madera, 42</span>
+                    <span>28001 Madrid</span>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Carpintería Artesanal. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
